@@ -1,8 +1,8 @@
 # Things Progress
 
-A tiny Mac menu bar app that shows how far you are with today's to-dos in [Things 3](https://culturedcode.com/things/). Every time you complete one, the ring closes a little more.
+![Things Progress in the menu bar: a ring next to 5/8. Below, the ring at 1/8, 3/8, 6/8 and as a checkmark at 8/8](docs/hero.png)
 
-![The ring closes as to-dos are completed, from 0/8 to 8/8](docs/ring.svg)
+A tiny Mac menu bar app that shows how far you are with today's to-dos in [Things 3](https://culturedcode.com/things/). Every time you complete one, the ring closes a little more.
 
 > **This app is 100% vibe-coded.** I described what I wanted, and an AI (Claude) wrote all of the code and this README. I use it myself, but I haven't reviewed the code line by line. It is one short Swift file, so feel free to read it before you install it.
 
@@ -13,6 +13,10 @@ A tiny Mac menu bar app that shows how far you are with today's to-dos in [Thing
 - Appears when Things is open and disappears when you quit Things.
 - Updates about every 15 seconds, and right away when you switch from Things to another app.
 - Click it for the percentage, a shortcut to your Today list and a **Start at Login** option.
+
+![The open menu: 5 of 8 done (62%), Open Today in Things, Refresh, Start at Login, Quit Things Progress](docs/menu.png)
+
+*The pictures are illustrations with sample numbers.*
 
 It only reads from Things and never changes your to-dos. It doesn't connect to the internet.
 
